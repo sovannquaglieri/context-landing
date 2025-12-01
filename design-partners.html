@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Partner Program - Context.ai</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/design-partners.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Context.ai</a>
+            <ul class="nav-links">
+                <li><a href="product.html">Product</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="design-partners.html" class="active">Design Partners</a></li>
+                <li><a href="security.html">Security</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="contact.html" class="cta-button">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Premium AI Brain -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <!-- Premium AI Brain Motif -->
+            <div class="premium-brain-container">
+                <svg viewBox="0 0 400 300" class="premium-brain" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Gradient Definitions -->
+                    <defs>
+                        <linearGradient id="brainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="nodeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#2563eb;stop-opacity:1" />
+                        </linearGradient>
+                        <filter id="premiumGlow">
+                            <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                            <feMerge>
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                        <filter id="softGlow">
+                            <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                            <feMerge>
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                    </defs>
+
+                    <!-- Outer Orbital Rings -->
+                    <circle cx="200" cy="150" r="130" class="orbital-ring ring-1" fill="none" stroke="url(#brainGradient)" stroke-width="1.5" opacity="0.2"/>
+                    <circle cx="200" cy="150" r="105" class="orbital-ring ring-2" fill="none" stroke="url(#brainGradient)" stroke-width="1.5" opacity="0.3"/>
+                    <circle cx="200" cy="150" r="80" class="orbital-ring ring-3" fill="none" stroke="url(#brainGradient)" stroke-width="1.5" opacity="0.4"/>
+
+                    <!-- Connection Paths Layer 1 (Outer) -->
+                    <g class="connections-layer-1">
+                        <path d="M200 40 Q250 80 200 150" class="conn-path path-1" fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.2" stroke-dasharray="5,5"/>
+                        <path d="M310 90 Q270 120 200 150" class="conn-path path-2" fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.2" stroke-dasharray="5,5"/>
+                        <path d="M340 150 Q270 150 200 150" class="conn-path path-3" fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.2" stroke-dasharray="5,5"/>
+                        <path d="M310 210 Q270 180 200 150" class="conn-path path-4" fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.2" stroke-dasharray="5,5"/>
+                        <path d="M200 260 Q250 220 200 150" class="conn-path path-5" fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.2" stroke-dasharray="5,5"/>
+                        <path d="M90 210 Q130 180 200 150" class="conn-path path-6" fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.2" stroke-dasharray="5,5"/>
+                        <path d="M60 150 Q130 150 200 150" class="conn-path path-7" fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.2" stroke-dasharray="5,5"/>
+                        <path d="M90 90 Q130 120 200 150" class="conn-path path-8" fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.2" stroke-dasharray="5,5"/>
+                    </g>
+
+                    <!-- Connection Paths Layer 2 (Inner) -->
+                    <g class="connections-layer-2">
+                        <path d="M200 70 Q220 100 200 150" class="conn-path-inner" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity="0.3"/>
+                        <path d="M270 100 Q240 125 200 150" class="conn-path-inner" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity="0.3"/>
+                        <path d="M285 150 Q240 150 200 150" class="conn-path-inner" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity="0.3"/>
+                        <path d="M270 200 Q240 175 200 150" class="conn-path-inner" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity="0.3"/>
+                        <path d="M200 230 Q220 200 200 150" class="conn-path-inner" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity="0.3"/>
+                        <path d="M130 200 Q160 175 200 150" class="conn-path-inner" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity="0.3"/>
+                        <path d="M115 150 Q160 150 200 150" class="conn-path-inner" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity="0.3"/>
+                        <path d="M130 100 Q160 125 200 150" class="conn-path-inner" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity="0.3"/>
+                    </g>
+
+                    <!-- Outer Neural Nodes (8 nodes) -->
+                    <g class="neural-nodes-outer">
+                        <circle cx="200" cy="40" r="10" class="node-outer node-1" fill="url(#nodeGradient)" filter="url(#softGlow)"/>
+                        <circle cx="310" cy="90" r="10" class="node-outer node-2" fill="url(#nodeGradient)" filter="url(#softGlow)"/>
+                        <circle cx="340" cy="150" r="10" class="node-outer node-3" fill="url(#nodeGradient)" filter="url(#softGlow)"/>
+                        <circle cx="310" cy="210" r="10" class="node-outer node-4" fill="url(#nodeGradient)" filter="url(#softGlow)"/>
+                        <circle cx="200" cy="260" r="10" class="node-outer node-5" fill="url(#nodeGradient)" filter="url(#softGlow)"/>
+                        <circle cx="90" cy="210" r="10" class="node-outer node-6" fill="url(#nodeGradient)" filter="url(#softGlow)"/>
+                        <circle cx="60" cy="150" r="10" class="node-outer node-7" fill="url(#nodeGradient)" filter="url(#softGlow)"/>
+                        <circle cx="90" cy="90" r="10" class="node-outer node-8" fill="url(#nodeGradient)" filter="url(#softGlow)"/>
+                    </g>
+
+                    <!-- Inner Neural Nodes (8 nodes) -->
+                    <g class="neural-nodes-inner">
+                        <circle cx="200" cy="70" r="7" class="node-inner node-1" fill="#60a5fa" opacity="0.8"/>
+                        <circle cx="270" cy="100" r="7" class="node-inner node-2" fill="#60a5fa" opacity="0.8"/>
+                        <circle cx="285" cy="150" r="7" class="node-inner node-3" fill="#60a5fa" opacity="0.8"/>
+                        <circle cx="270" cy="200" r="7" class="node-inner node-4" fill="#60a5fa" opacity="0.8"/>
+                        <circle cx="200" cy="230" r="7" class="node-inner node-5" fill="#60a5fa" opacity="0.8"/>
+                        <circle cx="130" cy="200" r="7" class="node-inner node-6" fill="#60a5fa" opacity="0.8"/>
+                        <circle cx="115" cy="150" r="7" class="node-inner node-7" fill="#60a5fa" opacity="0.8"/>
+                        <circle cx="130" cy="100" r="7" class="node-inner node-8" fill="#60a5fa" opacity="0.8"/>
+                    </g>
+
+                    <!-- Central Core -->
+                    <circle cx="200" cy="150" r="35" fill="url(#brainGradient)" filter="url(#premiumGlow)" class="core-pulse"/>
+                    <circle cx="200" cy="150" r="25" fill="#2563eb" opacity="0.8"/>
+                    <circle cx="200" cy="150" r="15" fill="#60a5fa" opacity="0.9"/>
+                    <circle cx="200" cy="150" r="8" fill="#ffffff" opacity="1"/>
+
+                    <!-- Exclusivity Badge -->
+                    <g class="exclusivity-badge" opacity="0.9">
+                        <rect x="145" y="275" width="110" height="20" rx="10" fill="#1e40af" opacity="0.15"/>
+                        <text x="200" y="289" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#2563eb" text-anchor="middle">EXCLUSIVE ACCESS</text>
+                    </g>
+                </svg>
+            </div>
+
+            <!-- Hero Text Content -->
+            <div class="hero-content">
+                <h1 class="hero-title">Design Partner Program</h1>
+                <p class="hero-subtitle">Help shape the future of AI-driven strategy and storytelling for real-asset teams.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Highlights Section -->
+    <section class="highlights-section">
+        <div class="highlights-container">
+            <!-- Highlight Card 1: Early Access -->
+            <div class="highlight-card card-1">
+                <div class="card-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="48" height="48" rx="12" fill="#eff6ff"/>
+                        <path d="M24 14L28 18L24 22" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M20 26L24 30L28 26" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="24" cy="24" r="2" fill="#2563eb"/>
+                        <circle cx="24" cy="24" r="9" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.5"/>
+                    </svg>
+                </div>
+                <h3 class="card-title">Early access</h3>
+                <p class="card-description">Use the Agent before public release.</p>
+                <div class="card-decoration">
+                    <div class="decoration-dot"></div>
+                    <div class="decoration-line"></div>
+                </div>
+            </div>
+
+            <!-- Highlight Card 2: Direct Influence -->
+            <div class="highlight-card card-2">
+                <div class="card-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="48" height="48" rx="12" fill="#eff6ff"/>
+                        <circle cx="24" cy="24" r="8" stroke="#2563eb" stroke-width="2" fill="none"/>
+                        <circle cx="24" cy="24" r="3" fill="#3b82f6"/>
+                        <line x1="24" y1="12" x2="24" y2="16" stroke="#60a5fa" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="24" y1="32" x2="24" y2="36" stroke="#60a5fa" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="12" y1="24" x2="16" y2="24" stroke="#60a5fa" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="32" y1="24" x2="36" y2="24" stroke="#60a5fa" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3 class="card-title">Direct influence</h3>
+                <p class="card-description">Refine how Context.ai understands information.</p>
+                <div class="card-decoration">
+                    <div class="decoration-dot"></div>
+                    <div class="decoration-line"></div>
+                </div>
+            </div>
+
+            <!-- Highlight Card 3: Private Onboarding -->
+            <div class="highlight-card card-3">
+                <div class="card-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="48" height="48" rx="12" fill="#eff6ff"/>
+                        <rect x="16" y="18" width="16" height="14" rx="2" stroke="#2563eb" stroke-width="2" fill="none"/>
+                        <path d="M20 18V16C20 14.8954 20.8954 14 22 14H26C27.1046 14 28 14.8954 28 16V18" stroke="#3b82f6" stroke-width="2"/>
+                        <circle cx="24" cy="25" r="2.5" fill="#60a5fa"/>
+                        <path d="M24 27.5V30" stroke="#60a5fa" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3 class="card-title">Private onboarding</h3>
+                <p class="card-description">Work closely with our product team.</p>
+                <div class="card-decoration">
+                    <div class="decoration-dot"></div>
+                    <div class="decoration-line"></div>
+                </div>
+            </div>
+
+            <!-- Highlight Card 4: Exclusive Insights -->
+            <div class="highlight-card card-4">
+                <div class="card-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="48" height="48" rx="12" fill="#eff6ff"/>
+                        <path d="M18 28L22 24L26 27L30 22" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="30" cy="22" r="2" fill="#3b82f6"/>
+                        <circle cx="26" cy="27" r="2" fill="#3b82f6"/>
+                        <circle cx="22" cy="24" r="2" fill="#3b82f6"/>
+                        <circle cx="18" cy="28" r="2" fill="#3b82f6"/>
+                        <path d="M32 20L34 18L32 16" stroke="#60a5fa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3 class="card-title">A competitive edge</h3>
+                <p class="card-description">Present stronger and faster.</p>
+                <div class="card-decoration">
+                    <div class="decoration-dot"></div>
+                    <div class="decoration-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview Section -->
+    <section class="dashboard-preview-section">
+        <div class="dashboard-container">
+            <h2 class="section-title">Experience the Future of Strategic Storytelling</h2>
+            <p class="section-subtitle">See how design partners leverage Context.ai to create compelling narratives</p>
+
+            <!-- Floating Dashboard Panels -->
+            <div class="dashboard-panels">
+                <!-- Panel 1: Insights Dashboard -->
+                <div class="dashboard-panel panel-insights">
+                    <div class="panel-header">
+                        <div class="panel-icon">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <circle cx="10" cy="10" r="8" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+                                <path d="M10 6V10L13 13" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="panel-title">AI Insights</span>
+                        <div class="panel-status">
+                            <div class="status-dot"></div>
+                            <span>Live</span>
+                        </div>
+                    </div>
+                    <div class="panel-content">
+                        <div class="insight-item">
+                            <div class="insight-label">Market Trend</div>
+                            <div class="insight-value positive">+12.4%</div>
+                        </div>
+                        <div class="insight-item">
+                            <div class="insight-label">Risk Score</div>
+                            <div class="insight-value neutral">Medium</div>
+                        </div>
+                        <div class="insight-item">
+                            <div class="insight-label">ROI Projection</div>
+                            <div class="insight-value positive">18.2%</div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                        <div class="insight-footer">
+                            <span class="footer-text">Analysis confidence: 94%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 2: Presentation Generator -->
+                <div class="dashboard-panel panel-presentation">
+                    <div class="panel-header">
+                        <div class="panel-icon">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <rect x="3" y="4" width="14" height="10" rx="1.5" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+                                <path d="M7 8H13M7 11H11" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="panel-title">Presentation Builder</span>
+                        <div class="panel-badge">Beta</div>
+                    </div>
+                    <div class="panel-content">
+                        <div class="slide-preview">
+                            <div class="slide-thumbnail slide-1">
+                                <div class="slide-title-bar"></div>
+                                <div class="slide-content-bars">
+                                    <div class="content-bar bar-1"></div>
+                                    <div class="content-bar bar-2"></div>
+                                    <div class="content-bar bar-3"></div>
+                                </div>
+                            </div>
+                            <div class="slide-thumbnail slide-2">
+                                <div class="slide-chart">
+                                    <div class="chart-bar" style="height: 40%;"></div>
+                                    <div class="chart-bar" style="height: 65%;"></div>
+                                    <div class="chart-bar" style="height: 85%;"></div>
+                                    <div class="chart-bar" style="height: 70%;"></div>
+                                </div>
+                            </div>
+                            <div class="slide-thumbnail slide-3">
+                                <div class="slide-title-bar"></div>
+                                <div class="slide-content-bars">
+                                    <div class="content-bar bar-1"></div>
+                                    <div class="content-bar bar-2"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="generation-status">
+                            <div class="status-text">
+                                <svg width="16" height="16" viewBox="0 0 16 16" class="spinner">
+                                    <circle cx="8" cy="8" r="6" stroke="#3b82f6" stroke-width="2" fill="none" stroke-dasharray="30" stroke-linecap="round"/>
+                                </svg>
+                                <span>Generating slides...</span>
+                            </div>
+                            <span class="status-progress">3 of 12 complete</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 3: Comparables Analysis -->
+                <div class="dashboard-panel panel-comparables">
+                    <div class="panel-header">
+                        <div class="panel-icon">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M3 8L5 6L8 9L13 4L17 8" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <rect x="3" y="12" width="14" height="5" rx="1" fill="#eff6ff"/>
+                            </svg>
+                        </div>
+                        <span class="panel-title">Comparables</span>
+                    </div>
+                    <div class="panel-content">
+                        <div class="comparable-row">
+                            <div class="comparable-name">Asset A</div>
+                            <div class="comparable-bar">
+                                <div class="bar-fill" style="width: 85%;"></div>
+                            </div>
+                            <div class="comparable-value">$2.4M</div>
+                        </div>
+                        <div class="comparable-row">
+                            <div class="comparable-name">Asset B</div>
+                            <div class="comparable-bar">
+                                <div class="bar-fill" style="width: 92%;"></div>
+                            </div>
+                            <div class="comparable-value">$2.6M</div>
+                        </div>
+                        <div class="comparable-row highlight">
+                            <div class="comparable-name">Target</div>
+                            <div class="comparable-bar">
+                                <div class="bar-fill" style="width: 78%;"></div>
+                            </div>
+                            <div class="comparable-value">$2.2M</div>
+                        </div>
+                        <div class="comparable-row">
+                            <div class="comparable-name">Asset C</div>
+                            <div class="comparable-bar">
+                                <div class="bar-fill" style="width: 68%;"></div>
+                            </div>
+                            <div class="comparable-value">$1.9M</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Shape the Future?</h2>
+                <p class="cta-description">Join a select group of real-asset teams defining the next generation of AI-driven strategy and storytelling.</p>
+                <a href="contact.html" class="cta-button-large">
+                    <span>Apply to the Design Partner Program</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 3L15 10L7 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <p class="cta-note">Limited spots available · Rolling application review</p>
+            </div>
+            
+            <!-- Decorative Elements -->
+            <div class="cta-decoration">
+                <svg width="200" height="200" viewBox="0 0 200 200" class="decoration-brain">
+                    <circle cx="100" cy="100" r="60" stroke="#3b82f6" stroke-width="1" fill="none" opacity="0.2" class="deco-ring-1"/>
+                    <circle cx="100" cy="100" r="40" stroke="#60a5fa" stroke-width="1" fill="none" opacity="0.3" class="deco-ring-2"/>
+                    <circle cx="100" cy="50" r="5" fill="#3b82f6" opacity="0.5" class="deco-node"/>
+                    <circle cx="140" cy="75" r="5" fill="#3b82f6" opacity="0.5" class="deco-node"/>
+                    <circle cx="140" cy="125" r="5" fill="#3b82f6" opacity="0.5" class="deco-node"/>
+                    <circle cx="100" cy="150" r="5" fill="#3b82f6" opacity="0.5" class="deco-node"/>
+                    <circle cx="60" cy="125" r="5" fill="#3b82f6" opacity="0.5" class="deco-node"/>
+                    <circle cx="60" cy="75" r="5" fill="#3b82f6" opacity="0.5" class="deco-node"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">Context.ai</div>
+                    <p class="footer-tagline">AI-driven decision intelligence for real-asset teams</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="product.html">How it works</a></li>
+                            <li><a href="features.html">Features</a></li>
+                            <li><a href="pricing.html">Pricing</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="design-partners.html">Design Partners</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Context.ai. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/design-partners.js"></script>
+</body>
+</html>

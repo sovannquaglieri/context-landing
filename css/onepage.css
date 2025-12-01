@@ -1,0 +1,262 @@
+/**
+ * One-Page Specific Styles
+ * Additional styling for the single-page scrollable version
+ */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Section spacing and visual rhythm */
+.page-section {
+    padding: calc(var(--spacing, 8px) * 12) calc(var(--spacing, 8px) * 4);
+    position: relative;
+    min-height: auto;
+}
+
+/* Visual separators between sections */
+.page-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1200px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #e5e7eb, transparent);
+    opacity: 0.5;
+}
+
+.page-section:first-of-type::before,
+section#home::before,
+.hero::before {
+    display: none;
+}
+
+/* Navigation active state */
+.nav-links a {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.nav-links a.active-anchor {
+    color: #3b82f6;
+    font-weight: 600;
+}
+
+.nav-links a.active-anchor::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #3b82f6;
+    border-radius: 2px;
+}
+
+/* Section anchors offset for fixed navigation */
+.anchor-offset {
+    scroll-margin-top: 80px;
+}
+
+/* About Section Styling */
+#about {
+    background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 100%);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: calc(var(--spacing, 8px) * 6);
+    max-width: 1200px;
+    margin: calc(var(--spacing, 8px) * 8) auto 0;
+}
+
+.about-card {
+    background: white;
+    padding: calc(var(--spacing, 8px) * 6);
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(59, 130, 246, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(59, 130, 246, 0.1);
+}
+
+.about-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 32px rgba(59, 130, 246, 0.12);
+    border-color: rgba(59, 130, 246, 0.2);
+}
+
+.about-card h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #3b82f6;
+    margin-bottom: calc(var(--spacing, 8px) * 3);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.about-card h3::before {
+    content: '';
+    width: 4px;
+    height: 24px;
+    background: linear-gradient(180deg, #3b82f6, #1e40af);
+    border-radius: 2px;
+}
+
+.about-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+/* FAQ Section enhancements */
+.faq-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.faq-card:hover {
+    transform: translateY(-2px);
+}
+
+.faq-card.open .faq-answer {
+    max-height: 2000px;
+    opacity: 1;
+    padding-top: calc(var(--spacing, 8px) * 3);
+}
+
+.faq-card.open .faq-toggle svg {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.faq-toggle svg {
+    transition: transform 0.3s ease;
+}
+
+/* Responsive adjustments for one-page layout */
+@media (max-width: 768px) {
+    .page-section {
+        padding: calc(var(--spacing, 8px) * 8) calc(var(--spacing, 8px) * 3);
+    }
+    
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: calc(var(--spacing, 8px) * 4);
+    }
+    
+    .nav-links a.active-anchor::after {
+        display: none;
+    }
+}
+
+/* Improved section transitions */
+section {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* CTA buttons consistency across sections */
+.btn-primary,
+.btn-secondary {
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
+}
+
+.btn-secondary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(59, 130, 246, 0.15);
+}
+
+/* Ensure proper stacking context */
+.nav {
+    z-index: 1000;
+}
+
+/* Feature blocks spacing */
+.feature-block {
+    padding: calc(var(--spacing, 8px) * 10) calc(var(--spacing, 8px) * 4);
+}
+
+.feature-block:nth-child(even) {
+    background: linear-gradient(135deg, #f9fafb 0%, #ffffff 100%);
+}
+
+/* Product sections styling */
+.product-section {
+    padding: calc(var(--spacing, 8px) * 10) calc(var(--spacing, 8px) * 4);
+}
+
+/* Pricing section spacing */
+.pricing-section {
+    padding-bottom: calc(var(--spacing, 8px) * 12);
+}
+
+/* Design Partner Program section */
+#dpp {
+    background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
+}
+
+/* Final CTA section */
+.page-section:last-of-type {
+    margin-bottom: 0;
+}
+
+/* Design Partner Program CTA */
+.dpp-cta-container {
+    text-align: center;
+    margin-top: calc(var(--spacing, 8px) * 10);
+}
+
+.btn-large {
+    padding: calc(var(--spacing, 8px) * 3) calc(var(--spacing, 8px) * 8);
+    font-size: 18px;
+}
+
+/* Hero content centering for About and DPP sections */
+.hero-content {
+    text-align: left;
+}
+
+#about .hero-content,
+#dpp .hero-content {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+#about .hero-subtitle {
+    margin-bottom: calc(var(--spacing, 8px) * 8);
+}
+
+/* Section content containers max width */
+.section-container,
+.feature-container,
+.pricing-container,
+.faq-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
